@@ -1,0 +1,3 @@
+# Palavras que devem ser removidas do vocabulário aceito (uma por linha).
+# Exemplo:
+# palavra

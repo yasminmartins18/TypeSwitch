@@ -1,0 +1,88 @@
+{
+  "version": "pt-br-ime-usp@1.0.0",
+  "generatedAt": "2026-12-16T03:45:36+00:00",
+  "source": {
+    "name": "Lista de palavras do português brasileiro — IME/USP",
+    "url": "https://www.ime.usp.br/~pf/dicios/",
+    "license": "CC BY 4.0",
+    "attribution": "Paulo Feofiloff (IME-USP), a partir do trabalho de Ricardo Ueda Karpischek para o dicionário br.ispell.",
+    "file": "data/sources/ime-usp/br-utf8.txt",
+    "sha256": "36ae3cead899c9746d116d2332422bc5ba23476132449d9f06911ef396bf3558"
+  },
+  "frequency": {
+    "name": "FrequencyWords Portuguese 2018 (pt_50k)",
+    "url": "https://github.com/hermitdave/FrequencyWords",
+    "license": "MIT",
+    "file": "data/sources/frequency-pt-50k.txt",
+    "sha256": "f97704382f97273ff59488b1885e7ac90d20f81fd92e5fbad3e3ce43633f495c"
+  },
+  "editorial": {
+    "include": {
+      "file": "data/dictionaries/editorial/include.txt",
+      "sha256": "cb35675e910ef3027f61308409613d4b399b4e441ce9b39ccd488f33aa6dfb91"
+    },
+    "exclude": {
+      "file": "data/dictionaries/editorial/exclude.txt",
+      "sha256": "f81bc10b80fc9e85a15b978ae2257ab9d677f8e151f1318dc438025a593f9f6a"
+    },
+    "blocklist": {
+      "file": "data/dictionaries/editorial/blocklist.txt",
+      "sha256": "a203f349fb729804550a373c1742881b0e39bee1e0e35cd499af6620ba26bc8a"
+    }
+  },
+  "lengths": {
+    "4": {
+      "file": "words-4.json",
+      "sha256": "8fe2be1deda709b893135e334fbc46094e93bae32e7eb95fc2396b0676390cfc",
+      "bytes": 40155,
+      "counts": {
+        "accepted": 1548,
+        "puzzle": 744,
+        "preferred": 1044,
+        "ambiguous": 229,
+        "withFrequency": 1046
+      }
+    },
+    "5": {
+      "file": "words-5.json",
+      "sha256": "7b3599c7b92af01a8c4fe068f8ccf8d2ac3bfd14f3d5d1bab78f3639c25889a7",
+      "bytes": 125321,
+      "counts": {
+        "accepted": 5350,
+        "puzzle": 1586,
+        "preferred": 2593,
+        "ambiguous": 522,
+        "withFrequency": 2732
+      }
+    },
+    "6": {
+      "file": "words-6.json",
+      "sha256": "47de6e674df6c4bb72a18363321f0d55844e1c31cdbb446e3635e516e09b3879",
+      "bytes": 218407,
+      "counts": {
+        "accepted": 11246,
+        "puzzle": 1364,
+        "preferred": 2195,
+        "ambiguous": 965,
+        "withFrequency": 3805
+      }
+    },
+    "7": {
+      "file": "words-7.json",
+      "sha256": "37a95839b53829364fc64bc5e530d33961472776c2857e7717aaf8e80dbbd7ef",
+      "bytes": 369333,
+      "counts": {
+        "accepted": 20386,
+        "puzzle": 1082,
+        "preferred": 1798,
+        "ambiguous": 1634,
+        "withFrequency": 4867
+      }
+    }
+  },
+  "index": {
+    "file": "pattern-index-5.json",
+    "sha256": "2425465cebb268ed751b62b9843f60acdc18767e42123ab78f9361a55a6af1b9",
+    "bytes": 380721
+  }
+}

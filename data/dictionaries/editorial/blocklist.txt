@@ -1,0 +1,32 @@
+# Palavras aceitas, mas proibidas como início/destino de desafios oficiais.
+# Curadoria mínima para o protótipo; a política editorial definitiva deve
+# ser revisada antes do lançamento.
+idiota
+idiotas
+burro
+burros
+estupido
+estupidos
+otario
+otarios
+merda
+merdas
+porra
+porras
+caralho
+caralhos
+puta
+putas
+puto
+putos
+bosta
+bostas
+cacete
+cacetes
+foder
+fodido
+fodida
+pinto
+pintos
+xoxota
+xoxotas

@@ -1,0 +1,3 @@
+# Palavras que devem entrar no vocabulário aceito (uma por linha).
+# Exemplo:
+# palavra

@@ -1,0 +1,61 @@
+{
+  "name": "TypeSwitch — uma letra muda tudo",
+  "short_name": "TypeSwitch",
+  "description": "Desafios diários de transformação de palavras em português brasileiro. Troque uma letra por vez e encontre o caminho mais curto.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "/jogar",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#f4efe4",
+  "theme_color": "#5a34f0",
+  "categories": ["games", "education", "word"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Classic de hoje",
+      "short_name": "Hoje",
+      "url": "/jogar",
+      "description": "O desafio diário do TypeSwitch"
+    },
+    {
+      "name": "Perfect de hoje",
+      "short_name": "Perfect",
+      "url": "/perfect",
+      "description": "O Classic com orçamento exato"
+    },
+    {
+      "name": "Treino livre",
+      "short_name": "Treino",
+      "url": "/treinar",
+      "description": "Infinite Switch de 4 a 7 letras"
+    }
+  ]
+}

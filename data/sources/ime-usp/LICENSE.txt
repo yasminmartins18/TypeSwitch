@@ -1,0 +1,24 @@
+Lista de palavras do português brasileiro
+==========================================
+
+Fonte:
+  https://www.ime.usp.br/~pf/dicios/br-utf8.txt
+  (redireciona para https://users.ime.usp.br/~pf/dicios/br-utf8.txt)
+
+Autor:
+  Paulo Feofiloff (IME-USP), a partir do trabalho de Ricardo Ueda
+  Karpischek para o dicionário br.ispell.
+
+Licença:
+  Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/deed.pt-br
+
+Atribuição exigida:
+  "Lista de palavras do português brasileiro, por Paulo Feofiloff
+  (IME-USP), derivada do dicionário br.ispell de Ricardo Ueda Karpischek,
+  licenciada sob CC BY 4.0."
+
+Observações:
+  - A lista pode estar incompleta e conter erros de grafia.
+  - O TypeSwitch normaliza acentos e cedilha para formar os nós do grafo.
+  - O snapshot usado pelo projeto está em data/sources/ime-usp/br-utf8.txt.

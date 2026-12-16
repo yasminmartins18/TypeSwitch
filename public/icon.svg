@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="TypeSwitch">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1724"/>
+      <stop offset="1" stop-color="#0e0c13"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.82" cy="0.18" r="0.62">
+      <stop offset="0" stop-color="#5a34f0" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#5a34f0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#halo)"/>
+  <rect x="96" y="96" width="320" height="320" rx="64" fill="#17131f" opacity="0.55"/>
+  <rect x="148" y="164" width="216" height="44" rx="22" fill="#d9f56d"/>
+  <rect x="234" y="164" width="44" height="196" rx="22" fill="#d9f56d"/>
+  <circle cx="363" cy="352" r="28" fill="#5a34f0"/>
+  <rect x="184" y="402" width="144" height="10" rx="5" fill="#f4efe4" opacity="0.55"/>
+</svg>

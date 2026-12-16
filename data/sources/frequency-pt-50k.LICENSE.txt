@@ -1,0 +1,21 @@
+FrequencyWords — Portuguese (2018) frequency list
+=================================================
+
+Fonte:
+  https://github.com/hermitdave/FrequencyWords
+  Arquivo: content/2018/pt/pt_50k.txt
+
+Licença:
+  MIT License
+  Copyright (c) 2016 Hermit Dave
+  https://github.com/hermitdave/FrequencyWords/blob/master/LICENSE
+
+Uso no TypeSwitch:
+  A lista é usada apenas como sinal de familiaridade/frequência para
+  classificar palavras como Puzzle Words e Preferred Path Words.
+  O texto integral da licença MIT está no repositório de origem.
+
+Observação:
+  A lista é derivada de legendas (OpenSubtitles) e pode conter ruído,
+  nomes próprios e formas coloquiais. O pipeline cruza a lista com o
+  dicionário IME-USP e aplica filtros editoriais.
